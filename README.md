@@ -1,6 +1,6 @@
 # real_seal
 
-<img width="1536" height="1024" alt="seal" src="https://github.com/user-attachments/assets/0a9180da-614e-448b-ad5e-be187e046f7e" />
+<img width="360" height="360" alt="seal" src="https://github.com/user-attachments/assets/0a9180da-614e-448b-ad5e-be187e046f7e" />
 
 [![GitHub stars](https://img.shields.io/github/stars/Iankulani/real_seal?style=for-the-badge&logo=github)](https://github.com/Iankulani/real_seal/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/Iankulani/real_seal?style=for-the-badge&logo=github)](https://github.com/Iankulani/real_seal/network)
